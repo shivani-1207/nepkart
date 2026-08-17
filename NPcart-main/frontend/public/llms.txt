@@ -1,0 +1,46 @@
+# NPCart - E-commerce Platform for Local Shops
+
+## Overview
+NPCart is a full-stack MERN (MongoDB, Express, React, Node.js) e-commerce platform that connects local shops with nearby customers in Uttar Pradesh.
+
+## Key Features
+- Multi-role support: Customer, Shopkeeper, Delivery Partner, Admin
+- Shop and product browsing
+- Shopping cart and wishlist functionality
+- Order management with real-time tracking
+- Payment integration (Razorpay)
+- Admin dashboard for shop and order management
+- Delivery partner assignment system
+- Review and rating system
+- Coupon management
+- Notification system
+
+## Technology Stack
+- **Frontend**: React 18, Vite, Tailwind CSS, React Router, Context API
+- **Backend**: Node.js, Express.js, MongoDB
+- **Payment**: Razorpay
+- **Image Storage**: Cloudinary
+- **Deployment**: Vercel (Frontend)
+
+## Accessibility Standards
+- WCAG 2.1 Level AA compliance
+- Proper form labels and ARIA attributes
+- Sufficient color contrast ratios
+- Semantic HTML structure
+- Keyboard navigation support
+
+## Performance Optimizations
+- Code splitting with Vite
+- Lazy loading for images
+- Render-blocking resources optimized
+- Unused JavaScript minimized
+- Production-ready bundle optimization
+
+## Contact Information
+- Email: awdheshmishra310@gmail.com, km5743557@gmail.com
+- Phone: +91-6388573740
+- GitHub: https://github.com/Awdheshmishra/NPcart
+- Website: https://npcart.vercel.app/
+
+## Developer
+Awdhesh Mishra - Full Stack MERN Developer
